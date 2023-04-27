@@ -4,7 +4,7 @@ Basic Code of `main.nim`
 ```nim
 import happyx
 
-var app = newApp()
+var app = registerApp()
 
 app.routes:
   "/":
