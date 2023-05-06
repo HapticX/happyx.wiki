@@ -6,8 +6,7 @@ import happyx
 
 appRoutes("app"):  # "app" is id of application root element in HTML
   "/":
-    buildHtml(hDiv):
-      "Hello, world!"
+    "Hello, world!"
 ```
 
 Basic Code of `main.html`
