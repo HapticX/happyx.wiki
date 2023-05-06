@@ -4,14 +4,10 @@ Basic Code of `main.nim`
 ```nim
 import happyx
 
-var app = registerApp()
-
-app.routes:
+appRoutes("app"):  # "app" is id of application root element in HTML
   "/":
     buildHtml(hDiv):
       "Hello, world!"
-
-app.start()
 ```
 
 Basic Code of `main.html`
