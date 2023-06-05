@@ -1,4 +1,4 @@
-# Static Site Generation
+# Server Side Rendering
 
 Basic Code of `main.nim`
 ```nim
