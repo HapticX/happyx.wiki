@@ -23,3 +23,24 @@ Compilation
 ```bash
 nim js main
 ```
+
+
+## `public` Folder Usage
+Project structure:
+```
+project/
+├─ src/
+│  ├─ public/
+│  │  ├─ hello.png
+│  ├─ main.nim
+├─ README.md
+```
+
+`main.nim` or any other nim file
+```nim
+import happyx
+
+appRoutes("app"):
+  "/":
+    tImg(src = "public/hello.png")
+```
