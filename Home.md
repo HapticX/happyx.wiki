@@ -12,14 +12,14 @@ HappyX support same syntax for backend and frontend ✨
 
 ## SSR
 ```nim
-serve("127.0.0.1", 5000):
+serve "127.0.0.1", 5000:
   "/":
     "Hello, world!"
 ```
 
 ## SPA
 ```nim
-appRoutes("app"):
+appRoutes "app":
   "/":
     "Hello, world!"
 ```
