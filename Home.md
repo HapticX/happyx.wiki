@@ -32,6 +32,7 @@ How you can see Happyx is simple to use! 🙂
 | Framework | Type | Url                                                                    |
 | :---      | :--: | :---                                                                   |
 | FastAPI   | SSR  | https://github.com/HapticX/happyx/wiki/HappyX-for-FastAPI-Programmers  |
+| Jester    | SSR  | https://github.com/HapticX/happyx/wiki/HappyX-for-Jester-Programmers   |
 | Prologue  | SSR  | https://github.com/HapticX/happyx/wiki/HappyX-for-Prologue-Programmers |
 
 
