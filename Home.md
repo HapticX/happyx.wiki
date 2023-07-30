@@ -27,6 +27,14 @@ appRoutes "app":
 How you can see Happyx is simple to use! 🙂
 
 
+## HappyX For ...
+
+| Framework | Type | Url                                                                    |
+| :---      | :--: | :---                                                                   |
+| FastAPI   | SSR  | https://github.com/HapticX/happyx/wiki/HappyX-for-FastAPI-Programmers  |
+| Prologue  | SSR  | https://github.com/HapticX/happyx/wiki/HappyX-for-Prologue-Programmers |
+
+
 ## How I Can Support This Project? ✨
 
 Just put a star or send PR if you can ✌
